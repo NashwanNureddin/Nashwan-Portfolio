@@ -1,0 +1,62 @@
+.header {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 200px 0 150px;
+}
+
+.logo-wrapper {
+  width: 210px;
+  height: 120px;
+}
+.logo-wrapper .logo-image {
+  width: 100%;
+  height: 100%;
+}
+
+.languages {  
+  width: 115px;
+  height: 38px;
+  background: transparent;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: 500;
+  font-size: 16px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+option {
+  color: #fff;
+  background: rgba(0, 0, 0);
+}
+.select-btn-wrapper {
+  position: relative;
+}
+.select-btn-wrapper .arrow, .lang-icon {
+  position: absolute;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 500;
+}
+.select-btn-wrapper .arrow {
+  left: 90px;
+  top: 15px;
+}
+.select-btn-wrapper .lang-icon {
+  left: 0;
+  top: 11px;
+  font-size: 16px;
+}
+.select-btn-wrapper .lang-icon {
+  left: 10px;
+}
+
+.header-btn {
+  font-weight: 700;
+  font-size: 15px;
+  padding: 11px 20px;
+  margin-left: 20px;
+}

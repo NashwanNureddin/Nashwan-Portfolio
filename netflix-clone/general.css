@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.background {
+  height: 95vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.9)0, rgba(0, 0, 0, 0.5)50%, rgba(0, 0, 0, 0.9)100%),
+  url(background-image/body-image.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+button {
+  background: rgb(229, 9, 20);
+  color: white;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: .3s;
+}
+button:hover {
+  background: rgb(196, 9, 18);
+}
+
